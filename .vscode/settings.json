@@ -1,0 +1,9 @@
+{
+  "python.defaultInterpreterPath": "C:\\Users\\gsybers\\AppData\\Local\\miniconda3\\envs\\geodata\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "jupyter.askForKernelRestart": false,
+  "jupyter.interactiveWindow.textEditor.executeSelection": true,
+  "files.associations": {
+    "*.ipynb": "jupyter-notebook"
+  }
+}

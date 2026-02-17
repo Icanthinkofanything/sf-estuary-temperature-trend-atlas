@@ -1,0 +1,36 @@
+project:
+  name: "Upper SF Estuary Temperature Warming"
+  start_year: 1970
+  end_year: 2025
+
+# Approximate bounding box for SF Bay-Delta / upper estuary region.
+# You can tighten this later or replace with a polygon mask.
+geo:
+  bbox:
+    west: -123.0
+    south: 37.0
+    east: -121.0
+    north: 39.0
+
+usgs:
+  parameter_cd: "00010"   # Water temperature
+  service: "dv"           # daily values (best for long records)
+  statistic_cd: "00003"  # mean (common in USGS DV)
+
+qc:
+  min_days_per_year: 200
+  plausible_c_min: -1
+  plausible_c_max: 40
+
+metrics:
+  hot_threshold_c: 20
+  seasons:
+    DJF: [12, 1, 2]
+    MAM: [3, 4, 5]
+    JJA: [6, 7, 8]
+    SON: [9, 10, 11]
+
+viz:
+  hero_station_id: ""
+  map_basemap: true
+  cmap: "viridis"
