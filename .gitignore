@@ -3,4 +3,6 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 .venv/
+.venvproj/
 .DS_Store
+run.log
